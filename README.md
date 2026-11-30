@@ -1,3 +1,3 @@
-# MyProject
+# Cornhole Demo
 
 Developed with Unreal Engine 5
